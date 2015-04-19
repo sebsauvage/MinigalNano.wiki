@@ -14,7 +14,6 @@ Thomas Rybak | http://www.minigal.dk/minigal-nano.html
 ## Status: waiting for reply
 Nick | Contact | Name | Status
 ------------ | ------------- | ------------- | -------------
-aldarone | alda@leetchee.fr | Alda Marteau-Hardi | waiting for reply
 bitbybit | crigon+github@crigon.name | | waiting for reply
 iGormilhit | igormilhit@mailoo.org | | waiting for reply
 Orangina Rouge | eric.watson-doqguhmm@yopmail.com| | waiting for reply
@@ -24,6 +23,7 @@ Sylvhem | sylvhem@lepubdelobservateur.fr| | waiting for reply
 ## Status: OK
 Nick | Contact | Name | Status
 ------------ | ------------- | ------------- | -------------
+aldarone | alda@leetchee.fr | Alda Marteau-Hardi | agrees to GPL or AGPL
 jniggemann | jn@hz6.de | Jan Niggemann | agrees to GPL or AGPL
 Lucas-C | lucas.cimon@gmail.com | Lucas Cimon | agrees to GPL or AGPL
 nodiscc | nodiscc@gmail.com| | agrees to GNU GPL, MIT or BSD 
