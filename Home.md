@@ -6,16 +6,16 @@ Welcome to the MinigalNano wiki!
 
 Nick | Contact | Name | Status
 ------------ | ------------- | ------------- | -------------
-bifek |
 cyberic99 | cyberic99@users.noreply.github.com | | invalid mail
-Nitrux Project | http://store.nitrux.in/
 Thomas Rybak | http://www.minigal.dk/minigal-nano.html
 
 ## Status: waiting for reply
 Nick | Contact | Name | Status
 ------------ | ------------- | ------------- | -------------
+bifek || | waiting for reply
 bitbybit | crigon+github@crigon.name | | waiting for reply
 iGormilhit | igormilhit@mailoo.org | | waiting for reply
+Nitrux Project | http://store.nitrux.in/| | waiting for reply
 Orangina Rouge | eric.watson-doqguhmm@yopmail.com| | waiting for reply
 sebsauvage  | sebsauvage@sebsauvage.net| | waiting for reply
 Sylvhem | sylvhem@lepubdelobservateur.fr| | waiting for reply
