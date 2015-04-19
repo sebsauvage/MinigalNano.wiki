@@ -17,7 +17,6 @@ Nick | Contact | Name | Status
 aldarone | alda@leetchee.fr | Alda Marteau-Hardi | waiting for reply
 bitbybit | crigon+github@crigon.name | | waiting for reply
 iGormilhit | igormilhit@mailoo.org | | waiting for reply
-nodiscc | nodiscc@gmail.com| | waiting for reply
 Orangina Rouge | eric.watson-doqguhmm@yopmail.com| | waiting for reply
 sebsauvage  | sebsauvage@sebsauvage.net| | waiting for reply
 Sylvhem | sylvhem@lepubdelobservateur.fr| | waiting for reply
@@ -27,4 +26,5 @@ Nick | Contact | Name | Status
 ------------ | ------------- | ------------- | -------------
 jniggemann | jn@hz6.de | Jan Niggemann | agrees to GPL or AGPL
 Lucas-C | lucas.cimon@gmail.com | Lucas Cimon | agrees to GPL or AGPL
+nodiscc | nodiscc@gmail.com| | agrees to GNU GPL, MIT or BSD 
 tmos | http://tomcanac.com/| Tom Canac | agrees to GPL or AGPL
