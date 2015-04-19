@@ -1,0 +1,30 @@
+Welcome to the MinigalNano wiki!
+
+#Tracking the re-licensing
+
+## Status: OPEN
+
+Nick | Contact | Name | Status
+------------ | ------------- | ------------- | -------------
+bifek |
+cyberic99 | cyberic99@users.noreply.github.com | | invalid mail
+Nitrux Project | http://store.nitrux.in/
+Thomas Rybak | http://www.minigal.dk/minigal-nano.html
+
+## Status: waiting for reply
+Nick | Contact | Name | Status
+------------ | ------------- | ------------- | -------------
+aldarone | alda@leetchee.fr | Alda Marteau-Hardi | waiting for reply
+bitbybit | crigon+github@crigon.name | | waiting for reply
+iGormilhit | igormilhit@mailoo.org | | waiting for reply
+Lucas-C | lucas.cimon@gmail.com | Lucas Cimon | waiting for reply
+nodiscc | nodiscc@gmail.com| | waiting for reply
+Orangina Rouge | eric.watson-doqguhmm@yopmail.com| | waiting for reply
+sebsauvage  | sebsauvage@sebsauvage.net| | waiting for reply
+Sylvhem | sylvhem@lepubdelobservateur.fr| | waiting for reply
+
+## Status: OK
+Nick | Contact | Name | Status
+------------ | ------------- | ------------- | -------------
+tmos | http://tomcanac.com/| Tom Canac | agrees to GPL or AGPL
+Jan Niggemann | jn@hz6.de | - | agrees to GPL or AGPL
