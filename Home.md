@@ -13,7 +13,6 @@ Thomas Rybak | http://www.minigal.dk/minigal-nano.html
 Nick | Contact | Name | Status
 ------------ | ------------- | ------------- | -------------
 bifek || | waiting for reply
-Nitrux Project | http://store.nitrux.in/| | waiting for reply
 Orangina Rouge | eric.watson-doqguhmm@yopmail.com| | waiting for reply
 sebsauvage  | sebsauvage@sebsauvage.net| | waiting for reply
 Sylvhem | sylvhem@lepubdelobservateur.fr| | waiting for reply
@@ -28,3 +27,6 @@ jniggemann | jn@hz6.de | Jan Niggemann | agrees to GPL or AGPL
 Lucas-C | lucas.cimon@gmail.com | Lucas Cimon | agrees to GPL or AGPL
 nodiscc | nodiscc@gmail.com| | agrees to GNU GPL, MIT or BSD 
 tmos | http://tomcanac.com/| Tom Canac | agrees to GPL or AGPL
+Nitrux Project | http://store.nitrux.in/| | Icons licensed under CC and must remain under CC
+
+We need to keep the CC-license for the icons, but that doesn't keep us from re-licensing our codebase under another open license (provided that every contributor agrees [or we re-implement the contribution]).
