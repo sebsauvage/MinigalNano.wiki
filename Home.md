@@ -4,18 +4,18 @@ Welcome to the MinigalNano wiki!
 
 ## Status: OPEN
 
-Nick | Contact | Name | Status
------------- | ------------- | ------------- | -------------
-cyberic99 | cyberic99@users.noreply.github.com | | invalid mail
+Nick | Contact | Name | Status | Contributions
+------------ | ------------- | ------------- | ------------- | -------------
+cyberic99 | cyberic99@users.noreply.github.com | | invalid mail | [commit](https://github.com/sebsauvage/MinigalNano/commits/master?author=cyberic99)
 Thomas Rybak | http://www.minigal.dk/minigal-nano.html
 
 ## Status: waiting for reply
-Nick | Contact | Name | Status
------------- | ------------- | ------------- | -------------
-bifek || | waiting for reply
+Nick | Contact | Name | Status | Contributions
+------------ | ------------- | ------------- | ------------- | -------------
+bifek || | waiting for reply | [commits](https://github.com/sebsauvage/MinigalNano/commits/master?author=bifek)
 Orangina Rouge | eric.watson-doqguhmm@yopmail.com| | waiting for reply
-sebsauvage  | sebsauvage@sebsauvage.net| | waiting for reply
-Sylvhem | sylvhem@lepubdelobservateur.fr| | waiting for reply
+sebsauvage  | sebsauvage@sebsauvage.net| | waiting for reply | [commits](https://github.com/sebsauvage/MinigalNano/commits/master?author=sebsauvage)
+Sylvhem | sylvhem@lepubdelobservateur.fr| | waiting for reply | [commits](https://github.com/sebsauvage/MinigalNano/commits/master?author=sylvhem)
 
 ## Status: OK
 Nick | Contact | Name | Status
