@@ -25,7 +25,7 @@ bitbybit | crigon+github@crigon.name | | agrees to GPL or AGPL
 iGormilhit | igormilhit@mailoo.org | | agrees to GPL or AGPL
 jniggemann | jn@hz6.de | Jan Niggemann | agrees to GPL or AGPL
 Lucas-C | lucas.cimon@gmail.com | Lucas Cimon | agrees to GPL or AGPL
-nodiscc | nodiscc@gmail.com| | agrees to GNU GPL, MIT or BSD 
+nodiscc | nodiscc@gmail.com| | agrees to GNU GPL, AGPL, MIT or BSD 
 tmos | http://tomcanac.com/| Tom Canac | agrees to GPL or AGPL
 Nitrux Project | http://store.nitrux.in/| | Icons licensed under CC and must remain under CC
 
