@@ -15,7 +15,6 @@ Nick | Contact | Name | Status | Contributions
 bifek || | waiting for reply | [commits](https://github.com/sebsauvage/MinigalNano/commits/master?author=bifek)
 Orangina Rouge | eric.watson-doqguhmm@yopmail.com| | waiting for reply
 sebsauvage  | sebsauvage@sebsauvage.net| | waiting for reply | [commits](https://github.com/sebsauvage/MinigalNano/commits/master?author=sebsauvage)
-Sylvhem | sylvhem@lepubdelobservateur.fr| | waiting for reply | [commits](https://github.com/sebsauvage/MinigalNano/commits/master?author=sylvhem)
 
 ## Status: OK
 Nick | Contact | Name | Status
@@ -26,6 +25,7 @@ iGormilhit | igormilhit@mailoo.org | | agrees to GPL or AGPL
 jniggemann | jn@hz6.de | Jan Niggemann | agrees to GPL or AGPL
 Lucas-C | lucas.cimon@gmail.com | Lucas Cimon | agrees to GPL or AGPL
 nodiscc | nodiscc@gmail.com| | agrees to GNU GPL, AGPL, MIT or BSD 
+Sylvhem | sylvhem@lepubdelobservateur.fr| | agrees to AGPL, GPL (preferably version 3) or CeCILL
 tmos | http://tomcanac.com/| Tom Canac | agrees to GPL or AGPL
 Nitrux Project | http://store.nitrux.in/| | Icons licensed under CC and must remain under CC
 
