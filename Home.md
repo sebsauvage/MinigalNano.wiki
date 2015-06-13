@@ -6,25 +6,25 @@ Welcome to the MinigalNano wiki!
 
 Nick | Contact | Name | Status | Contributions
 ------------ | ------------- | ------------- | ------------- | -------------
-cyberic99 | cyberic99@users.noreply.github.com | | invalid mail | [commit](https://github.com/sebsauvage/MinigalNano/commits/master?author=cyberic99)
 Thomas Rybak | http://www.minigal.dk/minigal-nano.html
 
 ## Status: waiting for reply
 Nick | Contact | Name | Status | Contributions
 ------------ | ------------- | ------------- | ------------- | -------------
-bifek || | waiting for reply | [commits](https://github.com/sebsauvage/MinigalNano/commits/master?author=bifek)
 Orangina Rouge | eric.watson-doqguhmm@yopmail.com| | waiting for reply
-sebsauvage  | sebsauvage@sebsauvage.net| | waiting for reply | [commits](https://github.com/sebsauvage/MinigalNano/commits/master?author=sebsauvage)
 
 ## Status: OK
 Nick | Contact | Name | Status
 ------------ | ------------- | ------------- | -------------
 aldarone | alda@leetchee.fr | Alda Marteau-Hardi | agrees to GPL or AGPL
+bifek | | | agrees to relicense
 bitbybit | crigon+github@crigon.name | | agrees to GPL or AGPL
+cyberic99 | | | agrees to relicense
 iGormilhit | igormilhit@mailoo.org | | agrees to GPL or AGPL
 jniggemann | jn@hz6.de | Jan Niggemann | agrees to GPL or AGPL
 Lucas-C | lucas.cimon@gmail.com | Lucas Cimon | agrees to GPL or AGPL
 nodiscc | nodiscc@gmail.com| | agrees to GNU GPL, AGPL, MIT or BSD 
+sebsauvage  | sebsauvage@sebsauvage.net| | agrees to relicense
 Sylvhem | sylvhem@lepubdelobservateur.fr| | agrees to AGPL, GPL (preferably version 3) or CeCILL
 tmos | http://tomcanac.com/| Tom Canac | agrees to GPL or AGPL
 Nitrux Project | http://store.nitrux.in/| | Icons licensed under CC and must remain under CC
