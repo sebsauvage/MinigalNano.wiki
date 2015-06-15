@@ -8,10 +8,6 @@ Nick | Contact | Name | Status | Contributions
 ------------ | ------------- | ------------- | ------------- | -------------
 Thomas Rybak | http://www.minigal.dk/minigal-nano.html
 
-## Status: waiting for reply
-Nick | Contact | Name | Status | Contributions
------------- | ------------- | ------------- | ------------- | -------------
-Orangina Rouge | eric.watson-doqguhmm@yopmail.com| | waiting for reply
 
 ## Status: OK
 Nick | Contact | Name | Status
@@ -24,6 +20,7 @@ iGormilhit | igormilhit@mailoo.org | | agrees to GPL or AGPL
 jniggemann | jn@hz6.de | Jan Niggemann | agrees to GPL or AGPL
 Lucas-C | lucas.cimon@gmail.com | Lucas Cimon | agrees to GPL or AGPL
 nodiscc | nodiscc@gmail.com| | agrees to GNU GPL, AGPL, MIT or BSD 
+Orangina Rouge | eric.watson-doqguhmm@yopmail.com| | agrees to relicense
 sebsauvage  | sebsauvage@sebsauvage.net| | agrees to relicense
 Sylvhem | sylvhem@lepubdelobservateur.fr| | agrees to AGPL, GPL (preferably version 3) or CeCILL
 tmos | http://tomcanac.com/| Tom Canac | agrees to GPL or AGPL
