@@ -10,6 +10,8 @@ This MiniGal Nano edition is a fork based on the work of [Thomas Rybak](http://w
  * Security improvements ;
  * Lazy loading (pictures are requested just before when they come in the viewport) ;
 
+As few security failures are still not fixed in the original MiniGal, we strongly encourage you to use this community edition.
+
 # Links
 * [Download](https://github.com/sebsauvage/MinigalNano/archive/master.zip)
 * [Source](https://github.com/sebsauvage/MinigalNano)
