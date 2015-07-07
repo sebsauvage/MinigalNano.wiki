@@ -1,29 +1,16 @@
-Welcome to the MinigalNano wiki!
+# Presentation
+MiniGal Nano is a very simple image gallery. It only requires php and GD (no database, no special libraries like PEAR or ImageMagick). MiniGal Nano does not have a web admin interface: You only have to drop your images in the photo folder.
 
-#Tracking the re-licensing
+This MiniGal Nano edition is a fork based on the work of [Thomas Rybak](http://www.minigal.dk/minigal-nano.html). Here are the modification the community already added : 
 
-## Status: OPEN
+ * Added a thumbnail cache ;
+ * Added gallery comment (create a comment.html file in each directory) ;
+ * New modern templates ;
+ * Disabled new version check ;
+ * Security improvements ;
+ * Lazy loading (pictures are requested just before when they come in the viewport) ;
 
-Nick | Contact | Name | Status | Contributions
------------- | ------------- | ------------- | ------------- | -------------
-Thomas Rybak | http://www.minigal.dk/minigal-nano.html
-
-
-## Status: OK
-Nick | Contact | Name | Status
------------- | ------------- | ------------- | -------------
-aldarone | alda@leetchee.fr | Alda Marteau-Hardi | agrees to GPL or AGPL
-bifek | | | agrees to relicense
-bitbybit | crigon+github@crigon.name | | agrees to GPL or AGPL
-cyberic99 | | | agrees to relicense
-iGormilhit | igormilhit@mailoo.org | | agrees to GPL or AGPL
-jniggemann | jn@hz6.de | Jan Niggemann | agrees to GPL or AGPL
-Lucas-C | lucas.cimon@gmail.com | Lucas Cimon | agrees to GPL or AGPL
-nodiscc | nodiscc@gmail.com| | agrees to GNU GPL, AGPL, MIT or BSD 
-Orangina Rouge | eric.watson-doqguhmm@yopmail.com| | agrees to relicense
-sebsauvage  | sebsauvage@sebsauvage.net| | agrees to relicense
-Sylvhem | sylvhem@lepubdelobservateur.fr| | agrees to AGPL, GPL (preferably version 3) or CeCILL
-tmos | http://tomcanac.com/| Tom Canac | agrees to GPL or AGPL
-Nitrux Project | http://store.nitrux.in/| | Icons licensed under CC and must remain under CC
-
-We need to keep the CC-license for the icons, but that doesn't keep us from re-licensing our codebase under another open license (provided that every contributor agrees [or we re-implement the contribution]).
+# Links
+* [Download](https://github.com/sebsauvage/MinigalNano/archive/master.zip)
+* [Source](https://github.com/sebsauvage/MinigalNano)
+* [Documentation](https://github.com/sebsauvage/MinigalNano/wiki/)
