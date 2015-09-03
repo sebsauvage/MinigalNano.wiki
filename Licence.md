@@ -2,13 +2,6 @@ Minigal Nano is licenced under the [Creative Commons Attribution-ShareAlike 3.0 
 
 # Re-licensing
 
-## Status: OPEN
-
-Nick | Contact | Name | Status | Contributions
------------- | ------------- | ------------- | ------------- | -------------
-Thomas Rybak | http://www.minigal.dk/minigal-nano.html
-
-
 ## Status: OK
 Nick | Contact | Name | Status
 ------------ | ------------- | ------------- | -------------
@@ -25,5 +18,6 @@ sebsauvage  | sebsauvage@sebsauvage.net| | agrees to relicense
 Sylvhem | sylvhem@lepubdelobservateur.fr| | agrees to AGPL, GPL (preferably version 3) or CeCILL
 tmos | http://tomcanac.com/| Tom Canac | agrees to GPL or AGPL
 Nitrux Project | http://store.nitrux.in/| | Icons licensed under CC and must remain under CC
+Thomas Rybak | http://www.minigal.dk/minigal-nano.html
 
 We need to keep the CC-license for the icons, but that doesn't keep us from re-licensing our codebase under another open license (provided that every contributor agrees [or we re-implement the contribution]).
